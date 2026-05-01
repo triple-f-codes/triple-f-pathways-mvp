@@ -1,0 +1,153 @@
+:root {
+  --bg: #0F0F0F;
+  --card-bg: #1A1A1A;
+  --text-primary: #FFFFFF;
+  --text-secondary: #C7C7C7;
+  --accent: #4CAF50;
+  --border: #2A2A2A;
+  --accent-hover: #66BB6A;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text-primary);
+}
+
+#root {
+  background: var(--bg);
+}
+
+.app {
+  background: var(--bg);
+}
+
+.app-header {
+  background: var(--bg);
+}
+
+.app-footer {
+  background: var(--bg);
+  border-color: var(--border);
+}
+
+.brand {
+  color: var(--accent);
+}
+
+.tagline {
+  color: var(--text-secondary);
+}
+
+.spark-selector {
+  background: var(--bg);
+}
+
+.spark-intro {
+  color: var(--text-primary);
+}
+
+.spark-subtitle {
+  color: var(--text-secondary);
+}
+
+.spark-card {
+  background: var(--card-bg);
+  border-color: var(--border);
+  color: var(--text-primary);
+}
+
+.spark-card:hover {
+  border-color: var(--accent);
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.15);
+}
+
+.spark-label {
+  color: var(--text-primary);
+}
+
+.spark-desc {
+  color: var(--text-secondary);
+}
+
+.pathway-list {
+  background: var(--bg);
+}
+
+.pathway-list-title {
+  color: var(--text-primary);
+}
+
+.pathway-list-desc {
+  color: var(--text-secondary);
+}
+
+.pathway-card {
+  background: var(--card-bg);
+  border-color: var(--border);
+}
+
+.pathway-card:hover {
+  box-shadow: 0 4px 16px rgba(76, 175, 80, 0.1);
+}
+
+.pathway-name {
+  color: var(--text-primary);
+}
+
+.pathway-category {
+  background: var(--accent);
+}
+
+.pathway-why {
+  color: var(--text-secondary);
+}
+
+.pathway-section-title {
+  color: var(--text-primary);
+}
+
+.path-item {
+  color: var(--text-secondary);
+}
+
+.start-link {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.start-link:hover {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+.family-question {
+  background: var(--card-bg);
+}
+
+.family-question-title {
+  color: var(--text-primary);
+}
+
+.family-btn {
+  background: var(--card-bg);
+  border-color: var(--border);
+  color: var(--text-primary);
+}
+
+.family-btn:hover {
+  border-color: var(--accent);
+  background: rgba(76, 175, 80, 0.1);
+}
+
+.family-guidance {
+  color: var(--text-secondary);
+  border-color: var(--border);
+}
+
+.back-btn {
+  color: var(--accent);
+}
+
+.back-btn:hover {
+  opacity: 0.8;
+}

@@ -1,0 +1,656 @@
+[
+  {
+    "id": "structure-discipline",
+    "label": "Structure & Discipline",
+    "shortDescription": "You thrive when there's a clear plan and expectations. Rules and routines give you confidence.",
+    "pathways": [
+      {
+        "name": "Military Service",
+        "category": "Service-Oriented",
+        "why": "The military gives you a clear structure, teammates who rely on you, and skills that translate to real jobs. Plus, you can earn money for college later.",
+        "pathsToGetThere": ["Enlist", "ROTC in high school", "Academy / military college"],
+        "startHereLinks": [
+          { "label": "ASVAB Practice Test", "url": "https://www.military.com/asvab" },
+          { "label": "Talk to a recruiter", "url": "#" }
+        ]
+      },
+      {
+        "name": "Law Enforcement",
+        "category": "Service-Oriented",
+        "why": "Protect and serve your community while working toward a stable career with benefits and pension.",
+        "pathsToGetThere": ["Police academy", "Criminal justice degree", "Community college + transfer"],
+        "startHereLinks": [
+          { "label": "Explore policing careers", "url": "https://www.bls.gov/ooh/protective-service/police-and-detectives.htm" },
+          { "label": "Local police explorer program", "url": "#" }
+        ]
+      },
+      {
+        "name": "Project Management",
+        "category": "Business & Admin",
+        "why": "Keep teams on track and deadlines met. You like making order out of chaos and seeing plans become reality.",
+        "pathsToGetThere": ["4-year degree", "PMP certification", "Apprenticeship"],
+        "startHereLinks": [
+          { "label": "What is project management?", "url": "https://www.pmi.org/certifications/project-management-professional" },
+          { "label": "Google Project Management Certificate", "url": "https://www.coursera.org/google-certificates/project-management-certificate" }
+        ]
+      },
+      {
+        "name": "Emergency Medicine",
+        "category": "Healthcare",
+        "why": "Stay cool under pressure and make quick decisions that save lives. Every shift is different but you always know what to do.",
+        "pathsToGetThere": ["EMT certification", "Paramedic training", "4-year nursing degree"],
+        "startHereLinks": [
+          { "label": "Become an EMT", "url": "https://www.nremt.org/" },
+          { "label": "Local EMT training", "url": "#" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mission-service",
+    "label": "Mission & Service",
+    "shortDescription": "You want your life to mean something. Helping others fills your cup.",
+    "pathways": [
+      {
+        "name": "Teaching",
+        "category": "Education",
+        "why": "Shape the next generation. You'll have summers off and the chance to actually change kids' lives.",
+        "pathsToGetThere": ["4-year education degree", "Alternate route certification", "Teach for America"],
+        "startHereLinks": [
+          { "label": "Explore teaching careers", "url": "https://www.teach.org/" },
+          { "label": "Local substitute teaching", "url": "#" }
+        ]
+      },
+      {
+        "name": "Nonprofit Work",
+        "category": "Service-Oriented",
+        "why": "Work for a cause you believe in—whether that's housing, hunger, environment, or advocacy.",
+        "pathsToGetThere": ["4-year degree", "Volunteer coordination", "Nonprofit management cert"],
+        "startHereLinks": [
+          { "label": "Find nonprofits near you", "url": "https://www.charitynavigator.org/" },
+          { "label": "Volunteer locally", "url": "#" }
+        ]
+      },
+      {
+        "name": "Social Work",
+        "category": "Healthcare",
+        "why": "Support families through hard times. Be the person who shows up when things are tough.",
+        "pathsToGetThere": ["Social work degree", "4-year + master's", "Case management cert"],
+        "startHereLinks": [
+          { "label": "Become a social worker", "url": "https://www.socialwork.org/" },
+          { "label": "Local DCS office", "url": "#" }
+        ]
+      },
+      {
+        "name": "Ministry & Pastoral Work",
+        "category": "Service-Oriented",
+        "why": "Lead people spiritually and serve your community through faith. Preach, teach, and support.",
+        "pathsToGetThere": ["Bible college", "Divinity school", "Theological degree"],
+        "startHereLinks": [
+          { "label": "Explore ministry programs", "url": "https://www.biblecolleges.org/" },
+          { "label": "Church youth group leader", "url": "#" }
+        ]
+      },
+      {
+        "name": "Public Health",
+        "category": "Healthcare",
+        "why": "Prevent disease and promote wellness on a community level. Think policy, education, and outreach.",
+        "pathsToGetThere": ["4-year public health degree", "MPH (master's)", "Epidemiology cert"],
+        "startHereLinks": [
+          { "label": "What is public health?", "url": "https://www.sph.tulane.edu/" },
+          { "label": "CDC teen resources", "url": "https://www.cdc.gov/" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "building-fixing",
+    "label": "Building & Fixing Things",
+    "shortDescription": "You want to work with your hands and see tangible results. Making things work feels satisfying.",
+    "pathways": [
+      {
+        "name": "Skilled Trades (Electrician, Plumber, HVAC)",
+        "category": "Hands-On Technical",
+        "why": "Never out of work. Everyone needs lights, water, and AC. Plus, you can start your own business later.",
+        "pathsToGetThere": ["Apprenticeship", "Trade school", "Union apprenticeship"],
+        "startHereLinks": [
+          { "label": "Explore the trades", "url": "https://www.contractorlicensing.com/" },
+          { "label": "Find an apprenticeship", "url": "https://www.dol.gov/apprenticeship" }
+        ]
+      },
+      {
+        "name": "Carpentry & Construction",
+        "category": "Hands-On Technical",
+        "why": "Build homes, offices, or anything in between. See your work stand for decades.",
+        "pathsToGetThere": ["Apprenticeship", "Trade school", "Community college"],
+        "startHereLinks": [
+          { "label": "NCCER curriculum", "url": "https://www.nccer.org/" },
+          { "label": "Local union apprenticeship", "url": "#" }
+        ]
+      },
+      {
+        "name": "Automotive Technology",
+        "category": "Hands-On Technical",
+        "why": "Fix cars, trucks, and heavy equipment. Every vehicle is different and the problem-solving never stops.",
+        "pathsToGetThere": ["Trade school", "Community college", "Manufacturer training"],
+        "startHereLinks": [
+          { "label": "ASE certification", "url": "https://www.asecert.org/" },
+          { "label": "Local mechanic shop", "url": "#" }
+        ]
+      },
+      {
+        "name": "Welding & Fabrication",
+        "category": "Hands-On Technical",
+        "why": "Create everything from bridges to art. Strong skills command strong pay and you can work anywhere.",
+        "pathsToGetThere": ["Trade school", "Apprenticeship", "Certification"],
+        "startHereLinks": [
+          { "label": "AWS welding certs", "url": "https://www.aws.org/certifications/" },
+          { "label": "Find a welding program", "url": "#" }
+        ]
+      },
+      {
+        "name": "Landscaping & Agriculture",
+        "category": "Hands-On Technical",
+        "why": "Work outside, grow food, and shape outdoor spaces. Nature is your workplace.",
+        "pathsToGetThere": ["UVA Extension program"],
+        "startHereLinks": [
+          { "label": "Explore landscaping careers", "url": "https://www.landscapepro.net/" },
+          { "label": "Local farm internship", "url": "#" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "leadership-responsibility",
+    "label": "Leadership & Responsibility",
+    "shortDescription": "People look to you to make the call. You're ready to step up and own the outcome.",
+    "pathways": [
+      {
+        "name": "Business Ownership",
+        "category": "Business & Admin",
+        "why": "Be your own boss. Build something from scratch and control your own destiny.",
+        "pathsToGetThere": ["Business degree", "Small business course", "Startup accelerator"],
+        "startHereLinks": [
+          { "label": "SBA small business guide", "url": "https://www.sba.gov/business-guide" },
+          { "label": "SCORE mentorship", "url": "https://www.score.org/" }
+        ]
+      },
+      {
+        "name": "Management & Supervision",
+        "category": "Business & Admin",
+        "why": "Lead teams, make decisions, and keep things running. You're the one people count on.",
+        "pathsToGetThere": ["4-year degree", "Management cert", "Work up from entry"],
+        "startHereLinks": [
+          { "label": "Explore management careers", "url": "https://www.bls.gov/ooh/management/" },
+          { "label": "Local management trainee", "url": "#" }
+        ]
+      },
+      {
+        "name": "Entrepreneurship",
+        "category": "Business & Admin",
+        "why": "Spot opportunities others miss and build solutions. Not satisfied with following? Build your own path.",
+        "pathsToGetThere": ["Business degree", "Entrepreneurship cert", "Self-taught"],
+        "startHereLinks": [
+          { "label": "Lean Startup methodology", "url": "https://books.google.com/books/about/The_Startup_Owner_s_Manual.html" },
+          { "label": "Local startup meetup", "url": "#" }
+        ]
+      },
+      {
+        "name": "Hospitality Management",
+        "category": "Business & Admin",
+        "why": "Run hotels, restaurants, or events. You thrive on making experiences happen for people.",
+        "pathsToGetThere": ["Hospitality degree", "Community college", "Work up from front-line"],
+        "startHereLinks": [
+          { "label": "Explore hospitality careers", "url": "https://www.ahla.org/" },
+          { "label": "Start in a restaurant", "url": "#" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "adventure-challenge",
+    "label": "Adventure & Challenge",
+    "shortDescription": "Boredom is your enemy. You need action, variety, and something to conquer.",
+    "pathways": [
+      {
+        "name": "Wildland Firefighting",
+        "category": "Service-Oriented",
+        "why": "Fight fires, protect forests, and work in the most remote places on earth. Not a desk job.",
+        "pathsToGetThere": ["Fire academy", "Seasonal hiring", "Forestry degree"],
+        "startHereLinks": [
+          { "label": "Become a wildland firefighter", "url": "https://www.fs.fed.us/workingwith us/fire.shtml" },
+          { "label": "Conservation Corp", "url": "https://www.conservationcorps.org/" }
+        ]
+      },
+      {
+        "name": "Outdoors & Recreation",
+        "category": "Hands-On Technical",
+        "why": "Guide hikes, climbs, or ski trips. Share your love of adventure with others.",
+        "pathsToGetThere": ["Outward Bound", "Guiding cert", "Outdoor edu degree"],
+        "startHereLinks": [
+          { "label": "NOLS courses", "url": "https://www.nols.edu/" },
+          { "label": "Local outdoor shop", "url": "#" }
+        ]
+      },
+      {
+        "name": "Personal Training & Fitness",
+        "category": "Healthcare",
+        "why": "Push people to their limits. Build your own client base and set your own schedule.",
+        "pathsToGetThere": ["Personal training cert", "Exercise Science degree", "Online cert"],
+        "startHereLinks": [
+          { "label": "NASM certification", "url": "https://www.nasm.org/" },
+          { "label": "Start at a gym", "url": "#" }
+        ]
+      },
+      {
+        "name": "Law Enforcement (Special Ops)",
+        "category": "Service-Oriented",
+        "why": "SWAT, FBI, DEA—you want the most intense law enforcement jobs out there.",
+        "pathsToGetThere": ["Police academy", "Military background", "Criminal justice degree"],
+        "startHereLinks": [
+          { "label": "Explore federal law enforcement", "url": "https://www.cbp.gov/careers" },
+          { "label": "Local PD explorer", "url": "#" }
+        ]
+      },
+      {
+        "name": "Aviation",
+        "category": "Hands-On Technical",
+        "why": "Fly planes, helicopters, or drones. The sky is not the limit—it's your office.",
+        "pathsToGetThere": ["Pilot school", "Military pilot training", "Flight degree"],
+        "startHereLinks": [
+          { "label": "Become a pilot", "url": "https://www.aopa.org/you-can-fly" },
+          { "label": "Find a flight school", "url": "#" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "creativity-expression",
+    "label": "Creativity & Expression",
+    "shortDescription": "You see the world differently and need to express what's in your head.",
+    "pathways": [
+      {
+        "name": "Graphic Design",
+        "category": "Creative",
+        "why": "Make things look cool. Brands, apps, and media all need your eye.",
+        "pathsToGetThere": ["Design degree", "Self-taught + portfolio", "Online courses"],
+        "startHereLinks": [
+          { "label": "Adobe Creative Cloud", "url": "https://www.adobe.com/creativecloud.html" },
+          { "label": "Behance portfolio", "url": "https://www.behance.net/" }
+        ]
+      },
+      {
+        "name": "Music & Audio",
+        "category": "Creative",
+        "why": "Write, record, perform, or produce. Music is your language.",
+        "pathsToGetThere": ["Music degree", "Self-taught", "Audio engineering school"],
+        "startHereLinks": [
+          { "label": "Explore music careers", "url": "https://www.billboard.com/" },
+          { "label": "Local studio internship", "url": "#" }
+        ]
+      },
+      {
+        "name": "Film & Video",
+        "category": "Creative",
+        "why": "Tell stories on screen. Direct, shoot, edit—bring visions to life.",
+        "pathsToGetThere": ["Film school", "Self-taught", "Film degree"],
+        "startHereLinks": [
+          { "label": "Explore film careers", "url": "https://www.sundance.org/" },
+          { "label": "YouTube tutorials", "url": "https://www.youtube.com/" }
+        ]
+      },
+      {
+        "name": "Writing & Content",
+        "category": "Creative",
+        "why": "Words are your tool. Blogs, scripts, books, social media—someone has to write it.",
+        "pathsToGetThere": ["English/Communications degree", "Self-taught", "Content courses"],
+        "startHereLinks": [
+          { "label": "Contribute to Medium", "url": "https://medium.com/" },
+          { "label": "Start a blog", "url": "#" }
+        ]
+      },
+      {
+        "name": "Game Design",
+        "category": "Creative",
+        "why": "Build worlds others play in. The gaming industry needs creative minds.",
+        "pathsToGetThere": ["Game design degree", "CS degree", "Self-taught"],
+        "startHereLinks": [
+          { "label": "Explore game design", "url": "https://www.gamedesigning.org/" },
+          { "label": "Unity learn", "url": "https://unity.com/learn" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "technology-problem-solving",
+    "label": "Technology & Problem-Solving",
+    "shortDescription": "You love puzzles and figuring out how things work. Code is just another language.",
+    "pathways": [
+      {
+        "name": "Software Development",
+        "category": "Tech",
+        "why": "Build apps, sites, and systems. Every company needs developers—work from anywhere.",
+        "pathsToGetThere": ["CS degree", "Coding bootcamp", "Self-taught"],
+        "startHereLinks": [
+          { "label": "FreeCodeCamp", "url": "https://www.freecodecamp.org/" },
+          { "label": "Codecademy", "url": "https://www.codecademy.com/" }
+        ]
+      },
+      {
+        "name": "IT & Cybersecurity",
+        "category": "Tech",
+        "why": "Protect systems from hackers. Every company needs security, and the work pays well.",
+        "pathsToGetThere": ["IT degree", "Certifications", "Self-taught"],
+        "startHereLinks": [
+          { "label": "CompTIA certs", "url": "https://www.comptia.org/certifications" },
+          { "label": "TryHackMe", "url": "https://tryhackme.com/" }
+        ]
+      },
+      {
+        "name": "Data Science & Analytics",
+        "category": "Tech",
+        "why": "Find patterns in data. Companies make decisions based on what you find.",
+        "pathsToGetThere": ["Data science degree", "Online courses", "Statistics degree"],
+        "startHereLinks": [
+          { "label": "Kaggle courses", "url": "https://www.kaggle.com/learn" },
+          { "label": "IBM Data Science cert", "url": "https://www.coursera.org/professional-certificates/ibm-data-science" }
+        ]
+      },
+      {
+        "name": "Computer Hardware Engineering",
+        "category": "Tech",
+        "why": "Design the machines. Phones, computers, IoT—someone has to build the hardware.",
+        "pathsToGetThere": ["Electrical Engineering", "Computer Engineering", "Trade school"],
+        "startHereLinks": [
+          { "label": "Explore hardware careers", "url": "https://www.bls.gov/ooh/computer-and-information-technology/" },
+          { "label": "Build your own PC", "url": "#" }
+        ]
+      },
+      {
+        "name": "Robotics",
+        "category": "Tech",
+        "why": "Build the future. Automation, drones, and AI need people who understand both code and machinery.",
+        "pathsToGetThere": ["Engineering degree", "Robotics cert", "Self-taught"],
+        "startHereLinks": [
+          { "label": "Explore robotics", "url": "https://www.theroboticsacademy.org/" },
+          { "label": "First Robotics", "url": "https://www.firstinspires.org/" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "people-care",
+    "label": "People & Care",
+    "shortDescription": "You genuinely care about others. Being there for people matters to you.",
+    "pathways": [
+      {
+        "name": "Nursing",
+        "category": "Healthcare",
+        "why": "Help patients directly. Hands-on care with stable pay and infinite job options.",
+        "pathsToGetThere": ["4-year nursing degree", "2-year RN program", "Accelerated BSN"],
+        "startHereLinks": [
+          { "label": "Explore nursing careers", "url": "https://www.nursingworld.org/" },
+          { "label": "Local nursing program", "url": "#" }
+        ]
+      },
+      {
+        "name": "Counseling & Therapy",
+        "category": "Healthcare",
+        "why": "Help people work through their stuff. Mental health matters.",
+        "pathsToGetThere": ["Psych degree", "Master's in counseling", "Licensed therapist"],
+        "startHereLinks": [
+          { "label": "Explore counseling careers", "url": "https://www.counseling.org/" },
+          { "label": "Start as a listener", "url": "https://www.7cups.com/" }
+        ]
+      },
+      {
+        "name": "Personal Care Services",
+        "category": "Healthcare",
+        "why": "Hair, nails, skincare—you help people feel good about themselves.",
+        "pathsToGetThere": ["Cosmetology school", "Barbering school", "Esthetics program"],
+        "startHereLinks": [
+          { "label": "Explore cosmetology", "url": "https://www.bellaanagency.com/" },
+          { "label": "Find a school", "url": "#" }
+        ]
+      },
+      {
+        "name": "Veterinary Medicine",
+        "category": "Healthcare",
+        "why": "Take care of animals. Pets are family and you want to be their doctor.",
+        "pathsToGetThere": ["Pre-vet degree", "Veterinary school", "Veterinary technician"],
+        "startHereLinks": [
+          { "label": "Explore vet careers", "url": "https://www.avma.org/" },
+          { "label": "Volunteer at a shelter", "url": "#" }
+        ]
+      },
+      {
+        "name": "Medical Assistant",
+        "category": "Healthcare",
+        "why": "Help doctors keep offices running. Direct patient care in a clinical setting.",
+        "pathsToGetThere": ["Medical assistant program", "Community college", "Online + clinical"],
+        "startHereLinks": [
+          { "label": "Explore medical assisting", "url": "https://www.aama-ntl.org/" },
+          { "label": "Find a program", "url": "#" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "money-stability",
+    "label": "Money & Stability",
+    "shortDescription": "You want security. A good job with benefits and a clear path forward matters to you.",
+    "pathways": [
+      {
+        "name": "Finance & Accounting",
+        "category": "Business & Admin",
+        "why": "Numbers are your friend. Every company needs someone to manage the money.",
+        "pathsToGetThere": ["Finance/Accounting degree", "CPA track", "Finance cert"],
+        "startHereLinks": [
+          { "label": "Explore finance careers", "url": "https://www.analyzefinancial.com/" },
+          { "label": "Start with budgeting", "url": "#" }
+        ]
+      },
+      {
+        "name": "Healthcare Administration",
+        "category": "Business & Admin",
+        "why": "Run a clinic or hospital. Business smarts + healthcare = stable career.",
+        "pathsToGetThere": ["Healthcare admin degree", "MHA", "Business degree"],
+        "startHereLinks": [
+          { "label": "Explore healthcare admin", "url": "https://www.ache.org/" },
+          { "label": "Volunteer at a clinic", "url": "#" }
+        ]
+      },
+      {
+        "name": "Real Estate",
+        "category": "Business & Admin",
+        "why": "Sell homes. Good money, flexible schedule, and you can start fast.",
+        "pathsToGetThere": ["Real estate license", "Pre-licensing course", "Work with an agent"],
+        "startHereLinks": [
+          { "label": "Get your real estate license", "url": "https://www.nar.realtor/" },
+          { "label": "Shadow an agent", "url": "#" }
+        ]
+      },
+      {
+        "name": "Banking & Lending",
+        "category": "Business & Admin",
+        "why": "Help people buy homes, start businesses, and manage money. Traditional, stable, and respected.",
+        "pathsToGetThere": ["Business degree", "Banking cert", "Entry-level + climb"],
+        "startHereLinks": [
+          { "label": "Explore banking careers", "url": "https://www.aba.com/" },
+          { "label": "Apply at local banks", "url": "#" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "independence-freedom",
+    "label": "Independence & Freedom",
+    "shortDescription": "You value autonomy. You want to choose your hours, your work, and your life.",
+    "pathways": [
+      {
+        "name": "Freelancing",
+        "category": "Business & Admin",
+        "why": "Be your own boss. Pick your clients, set your rates, work from anywhere.",
+        "pathsToGetThere": ["Skill + portfolio", "Online platforms", "Self-marketing"],
+        "startHereLinks": [
+          { "label": "Upwork guide", "url": "https://www.upwork.com/" },
+          { "label": "Fiverr setup", "url": "https://www.fiverr.com/" }
+        ]
+      },
+      {
+        "name": "Skilled Trade Business",
+        "category": "Business & Admin",
+        "why": "Start your own HVAC, electrical, or plumbing company. High demand, no boss.",
+        "pathsToGetThere": ["Trade apprenticeship", "Licensing", "Business course"],
+        "startHereLinks": [
+          { "label": "SBA guide", "url": "https://www.sba.gov/business-guide" },
+          { "label": "Find a mentor", "url": "#" }
+        ]
+      },
+      {
+        "name": "Photography",
+        "category": "Creative",
+        "why": "Capture moments. Weddings, portraits, events—you make memories.",
+        "pathsToGetThere": ["Photography school", "Self-taught", "Assistantship"],
+        "startHereLinks": [
+          { "label": "Explore photography", "url": "https://www.photography.edu/" },
+          { "label": "Start with your phone", "url": "#" }
+        ]
+      },
+      {
+        "name": "Trucking & Logistics",
+        "category": "Hands-On Technical",
+        "why": "Be on the road. See the country, set your own schedule, and get paid.",
+        "pathsToGetThere": ["CDL training", "Company training", "Owner-operator"],
+        "startHereLinks": [
+          { "label": "Get your CDL", "url": "https://www.cdlcareernews.com/" },
+          { "label": "Apply to carriers", "url": "#" }
+        ]
+      },
+      {
+        "name": "E-commerce",
+        "category": "Business & Admin",
+        "why": "Sell products online. Amazon, Etsy, or your own store—you run it.",
+        "pathsToGetThere": ["Online courses", "Self-taught", "Small business grant"],
+        "startHereLinks": [
+          { "label": "Amazon seller guide", "url": "https://sellercentral.amazon.com/" },
+          { "label": "Shopify setup", "url": "https://www.shopify.com/" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "academics-mastery",
+    "label": "Academics & Mastery",
+    "shortDescription": "Learning is your thing. You want to master subjects and keep growing.",
+    "pathways": [
+      {
+        "name": "Engineering",
+        "category": "Tech",
+        "why": "Solve hard problems with math and science. Every industry needs engineers.",
+        "pathsToGetThere": ["4-year engineering degree", "Transfer from community college", "Masters after BS"],
+        "startHereLinks": [
+          { "label": "Explore engineering", "url": "https://www.engineeringforkids.com/" },
+          { "label": "Khan academy math", "url": "https://www.khanacademy.org/" }
+        ]
+      },
+      {
+        "name": "Pre-Med / Medicine",
+        "category": "Healthcare",
+        "why": "Become a doctor. Long road, high reward—help people at the highest level.",
+        "pathsToGetThere": ["Pre-med + medical school", "BS/MD programs", "Osteopathic path"],
+        "startHereLinks": [
+          { "label": "Explore medical careers", "url": "https://www.aamc.org/" },
+          { "label": "Shadow a doctor", "url": "#" }
+        ]
+      },
+      {
+        "name": "Law",
+        "category": "Business & Admin",
+        "why": "Know the law. Argue cases, write policies, or start firms.",
+        "pathsToGetThere": ["Pre-law + law school", "Paralegal first", "Legal assistant"],
+        "startHereLinks": [
+          { "label": "Explore law careers", "url": "https://www.americanbar.org/" },
+          { "label": "Mock trial team", "url": "#" }
+        ]
+      },
+      {
+        "name": "Research Science",
+        "category": "Tech",
+        "why": "Discover new things. Work in labs, publish papers, and push knowledge forward.",
+        "pathsToGetThere": ["PhD path", "Research assistant", "NSF REU programs"],
+        "startHereLinks": [
+          { "label": "Explore research", "url": "https://www.nsf.gov/" },
+          { "label": "Find research labs", "url": "#" }
+        ]
+      },
+      {
+        "name": "Architecture",
+        "category": "Creative",
+        "why": "Design buildings. Combine art, math, and engineering into lasting structures.",
+        "pathsToGetThere": ["Architecture degree", "5-year BArch", "Internship + licensing"],
+        "startHereLinks": [
+          { "label": "Explore architecture", "url": "https://www.ncarb.org/" },
+          { "label": "Design software tutorials", "url": "#" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "competition-performance",
+    "label": "Competition & Performance",
+    "shortDescription": "You want to win and be seen. You thrive under pressure and love the spotlight.",
+    "pathways": [
+      {
+        "name": "Professional Sports",
+        "category": "Athletics",
+        "why": "Play for a living. It's hard, but if you've got the drive, the lifestyle can't be beat.",
+        "pathsToGetThere": ["High school + college sports", "Minor league", "Go pro"],
+        "startHereLinks": [
+          { "label": "NCAA guide", "url": "https://www.ncaa.org/" },
+          { "label": "Work with a trainer", "url": "#" }
+        ]
+      },
+      {
+        "name": "Sports Medicine",
+        "category": "Healthcare",
+        "why": "Keep athletes playing. Train, rehabilitate, and get players back in the game.",
+        "pathsToGetThere": ["Athletic training degree", "Physical therapy", "Exercise science"],
+        "startHereLinks": [
+          { "label": "Explore athletic training", "url": "https://www.nata.org/" },
+          { "label": "Shadow an ATC", "url": "#" }
+        ]
+      },
+      {
+        "name": "Coaching",
+        "category": "Education",
+        "why": "Teach others to win. Pass on what you know and lead teams.",
+        "pathsToGetThere": ["Coaching cert", "Sports management", "Play and coach"],
+        "startHereLinks": [
+          { "label": "Explore coaching", "url": "https://www.coaches.org/" },
+          { "label": "Volunteer to coach", "url": "#" }
+        ]
+      },
+      {
+        "name": "Sales & Marketing",
+        "category": "Business & Admin",
+        "why": "Close deals. You love the chase and the win—good sales reps make bank.",
+        "pathsToGetThere": ["Sales certification", "Business degree", "Sales trainee"],
+        "startHereLinks": [
+          { "label": "Explore sales careers", "url": "https://www.asalesguy.com/" },
+          { "label": "Sell something now", "url": "#" }
+        ]
+      },
+      {
+        "name": "Broadcasting & Sports Journalism",
+        "category": "Creative",
+        "why": "Call the game. Be the voice people hear during the biggest moments.",
+        "pathsToGetThere": ["Broadcasting degree", "Communications", "Student radio/TV"],
+        "startHereLinks": [
+          { "label": "Explore broadcasting", "url": "https://www.rtnda.org/" },
+          { "label": "Start a podcast", "url": "#" }
+        ]
+      }
+    ]
+  }
+]

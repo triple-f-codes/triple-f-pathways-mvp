@@ -1,0 +1,76 @@
+.pathway-list {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.pathway-list-header {
+  margin-bottom: 2rem;
+}
+
+.pathway-list-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.pathway-list-desc {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+}
+
+.pathways-container {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.family-question {
+  margin-top: 3rem;
+  padding: 2rem;
+  background: var(--card-bg);
+  border-radius: 12px;
+}
+
+.family-question-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.family-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.family-btn {
+  font-size: 0.95rem;
+  padding: 0.6rem 1.25rem;
+  background: var(--card-bg);
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: var(--text-primary);
+}
+
+.family-btn:hover {
+  border-color: var(--accent);
+  background: rgba(76, 175, 80, 0.1);
+}
+
+.family-guidance {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
